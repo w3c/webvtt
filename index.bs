@@ -505,12 +505,9 @@ CSS comment (e.g. <code>/**/</code>).</p>
  viewport's height and the <a lt="WebVTT cue box">cue box</a> would cover 35% of the video
  viewport's height.</p>
 
- <p>The text within the first cue's cue box is aligned using the "align" cue setting. For
- left-to-right rendered text, "start" alignment is the left of that box, for right-to-left rendered
- text the right of the box. So, independent of the directionality of the text, it will stay
- underneath that speaker. Note that "center" position alignment of the cue box is the default for
- start aligned text, in order to avoid having the box move when the base direction of the text
- changes (from left-to-right to right-to-left or vice versa) as a result of translation.</p>
+ <p>The first cue uses "align:left", so the text is left-aligned within
+ the cue box regardless of its base direction. The explicit "line-left"
+ position alignment keeps the left edge of the box at the 10% mark.</p>
 
  <p>The second cue has its <a lt="WebVTT cue box">cue box</a> right aligned at the 90% mark of the
  video viewport width ("right" aligned text right aligns the box). The same effect can be achieved
@@ -5218,11 +5215,10 @@ present in the <{video}> element's document tree.</p>
      No match &lt;00:00:12.000> (no elements)
 
      00:00:16.000 --> 00:00:24.000
-     &lt;00:00:16.000> &lt;c>This&lt;/c>
+     &lt;c>This&lt;/c>
      &lt;00:00:18.000> &lt;c>can&lt;/c>
      &lt;00:00:20.000> &lt;c>match&lt;/c>
      &lt;00:00:22.000> &lt;c>:past/:future&lt;/c>
-     &lt;00:00:24.000>
      </pre>
     </td>
    </tr>
